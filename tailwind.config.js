@@ -4,6 +4,9 @@ module.exports = {
     "./content/**/*.{html,md}",
     "./themes/blowfish/layouts/**/*.html",
     "./themes/blowfish/content/**/*.{html,md}",
+    // Story Seed Library: the site's own layouts (e.g. partials/donate-card.html)
+    // when this theme is compiled from themes/blowfish inside the site repo.
+    "../../layouts/**/*.html",
     "./node_modules/tw-elements/js/**/*.js"
   ],
   darkMode: "class",
